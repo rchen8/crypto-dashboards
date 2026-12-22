@@ -96,8 +96,9 @@
 ### Stablecoin
 - https://app.rwa.xyz/stablecoins
 - https://defillama.com/stablecoins
+- https://eurostablecoins.xyz/euro-stablecoins
+- https://fxscan.xyz
 - https://usdc.cool
-- https://www.roinevirta.com/euro
 - https://www.stablecoinrates.xyz
 - https://www.stablepulse.org
 
